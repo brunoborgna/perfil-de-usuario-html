@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Perfil de usuario con biografía, datos de contacto y formulario de actualización.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header, footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1em;
+        }
+        main {
+            padding: 20px;
+        }
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+        article {
+            margin: 20px 0;
+        }
+        table {
+            border-collapse: collapse;
+            margin: 20px 0;
+            width: 50%;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        form {
+            margin: 20px 0;
+        }
+        form input, form textarea {
+            display: block;
+            margin: 10px 0;
+            width: 50%;
+            padding: 8px;
+        }
+        form button {
+            padding: 8px 16px;
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Perfil de Usuario</h1>
+</header>
+
+<main>
+    <!-- Imagen de perfil -->
+    <section>
+        <img src="https://via.placeholder.com/150" alt="Foto de perfil del usuario">
+    </section>
+
+    <!-- Biografía -->
+    <article>
+        <h2>Biografía</h2>
+        
+    </article>
+
+    <!-- Tabla de contacto -->
+    <section>
+        <h2>Detalles de Contacto</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>Tipo</th>
+                <th>Información</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Email</td>
+                <td>juanperez@example.com</td>
+            </tr>
+            <tr>
+                <td>Teléfono</td>
+                <td>+54 11 1234-5678</td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Formulario -->
+    <section>
+        <h2>Actualizar Perfil</h2>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="bio">Biografía:</label>
+            <textarea id="bio" name="bio" rows="4"></textarea>
+
+            <button type="submit">Actualizar</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Perfil de Usuario - Todos los derechos reservados</p>
+</footer>
+</body>
+</html>
